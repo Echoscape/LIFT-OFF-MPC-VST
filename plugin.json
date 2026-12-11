@@ -1,0 +1,28 @@
+{
+  "name": "Lift Off",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EzsB",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "LiftOff",
+  "knobs": [
+    { "parameter": 1, "label": "Lift" },
+    { "parameter": 6, "label": "Filter" },
+    { "parameter": 4, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 7, "label": "Gate" },
+    { "parameter": 8, "label": "Reverb" },
+    { "parameter": 10, "label": "Noise" }
+  ],
+  "file32": "VST/lift-off-arm32.so",
+  "file64": "VST/lift-off-arm64.so",
+  "description": "One-macro transition FX: push LIFT and a high-pass sweep, tempo-synced gate, reverb, ping-pong delay, noise riser, pitch rise, widening and crush all climb together. Auto Ride builds over 1-16 bars in time with the song.",
+  "author": "ECHOSCAPE",
+  "url": "https://github.com/Echoscape/LIFT-OFF-MPC-VST",
+  "license": "MIT"
+}

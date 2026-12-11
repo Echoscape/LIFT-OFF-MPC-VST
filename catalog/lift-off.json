@@ -1,0 +1,22 @@
+{
+  "id": "lift-off",
+  "name": "Lift Off",
+  "author": "ECHOSCAPE",
+  "repo": "Echoscape/LIFT-OFF-MPC-VST",
+  "kind": "effect",
+  "license": "MIT",
+  "summary": "One-macro transition FX: push Lift and a high-pass sweep, tempo-synced gate, reverb, ping-pong delay, noise riser, pitch rise, widening and crush all build together. Auto Ride builds over 1-16 bars.",
+  "screenshot": "https://raw.githubusercontent.com/Echoscape/LIFT-OFF-MPC-VST/main/docs/img/lift-off.png",
+  "style": "transition",
+  "tags": [
+    "riser",
+    "transition",
+    "build-up",
+    "filter",
+    "gate",
+    "reverb",
+    "edm",
+    "hyperpop"
+  ],
+  "homepage": "https://www.thumpermusic.us/"
+}

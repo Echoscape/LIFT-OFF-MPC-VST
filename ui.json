@@ -1,0 +1,1 @@
+{ "kit": "violet", "pages": [ { "name": "MAIN", "controls": [ { "param": "Lift", "widget": "knob" }, { "param": "Filter", "widget": "knob" }, { "param": "Gate", "widget": "knob" }, { "param": "Mix", "widget": "knob" } ] } ] }
